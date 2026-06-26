@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Github Explorer</string>
+
+    <!-- Repositories screen -->
+    <string name="repositories_title">Github Repositories</string>
+    <string name="search_language_hint">Filter by language (e.g. kotlin)</string>
+    <string name="search_clear">Clear search</string>
+    <string name="content_description_owner_avatar">Owner avatar</string>
+    <string name="content_description_owner_avatar_formatted">Owner avatar for %s</string>
+
+    <!-- Empty / error states -->
+    <string name="empty_title">No repositories found</string>
+    <string name="empty_subtitle">Try a different language filter.</string>
+    <string name="error_network">You appear to be offline. Showing cached results when available.</string>
+    <string name="error_rate_limited">GitHub rate limit reached. Please try again in a moment.</string>
+    <string name="error_server">Something went wrong while talking to GitHub.</string>
+    <string name="error_unknown">Unexpected error. Please try again.</string>
+    <string name="retry">Retry</string>
+
+    <!-- Details screen -->
+    <string name="details_stars">Stars</string>
+    <string name="details_forks">Forks</string>
+    <string name="details_watchers">Watchers</string>
+    <string name="details_open_issues">Open issues</string>
+    <string name="details_language">Language</string>
+    <string name="details_last_update">Last update</string>
+    <string name="details_owner">Owner</string>
+    <string name="details_no_description">No description provided.</string>
+    <string name="details_open_in_github">Open on GitHub</string>
+    <string name="back">Back</string>
+</resources>
