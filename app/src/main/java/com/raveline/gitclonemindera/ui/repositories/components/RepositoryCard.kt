@@ -102,6 +102,8 @@ fun RepositoryCard(
                     text = repository.ownerLogin,
                     style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.secondary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
 
